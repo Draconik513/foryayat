@@ -210,7 +210,7 @@ const NameBillboard = () => {
         fontWeight="bold"
         letterSpacing={0.08}
       >
-        Laura
+        Naya
       </Text>
     </group>
   );
